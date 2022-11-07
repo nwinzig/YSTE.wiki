@@ -9,6 +9,12 @@
 
 Feature - Product Listings/Product Details
 * All users can see Products
-* Logged in users can create product listings.
-* Product owners can update/delete product listings.
+* Logged in users can create product listings
+* Product owners can update/delete product listings
 * Clicking on product listing will display product details page
+
+
+Feature - Shopping Cart
+* Logged in users can view products in shopping cart
+* Logged in users can add products to shopping cart
+* Logged in users can update/delete items in shopping cart
