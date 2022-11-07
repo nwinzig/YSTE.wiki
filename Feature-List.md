@@ -18,3 +18,10 @@ Feature - Shopping Cart
 * Logged in users can view products in shopping cart
 * Logged in users can add products to shopping cart
 * Logged in users can update/delete items in shopping cart
+
+Feature - Comments/Reviews
+* Logged in users can leave comments/reviews
+* All users can see comments/reviews
+* Logged in users can update/delete own comments/reviews
+* Logged in users can leave reviews on Shops
+
