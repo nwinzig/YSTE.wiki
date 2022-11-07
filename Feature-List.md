@@ -8,7 +8,7 @@
 
 
 Feature - Product Listings/Product Details
-1. All users can see Products
-2. Logged in users can create product listings.
-3. Product owners can update/delete product listings.
-4. Clicking on product listing will display product details page
+* All users can see Products
+* Logged in users can create product listings.
+* Product owners can update/delete product listings.
+* Clicking on product listing will display product details page
