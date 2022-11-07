@@ -25,3 +25,6 @@ Feature - Comments/Reviews
 * Logged in users can update/delete own comments/reviews
 * Logged in users can leave reviews on Shops
 
+
+Feature - Search
+* All users can use search to filter and paginate for product listings
